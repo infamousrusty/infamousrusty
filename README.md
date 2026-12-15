@@ -11,13 +11,10 @@ I also run **[infamous / defensive security](https://infamous.is)**, a small bus
 - **Layer the defences.** No single control is perfect, so I use several that fail for different reasons, and make sure I'd notice if one gave way. That's defence in depth.
 - **Keep it simple and self-hosted where it makes sense.** Open source, offline-capable and easy to rebuild beats clever and fragile.
 
-## A few things I've made
+## A couple of things I've made
 
-| Project | What it is |
-| :--- | :--- |
-| [tagsha](https://github.com/infamousrusty/tagsha) | Looks up the exact SHA behind a container image tag, so you can stop trusting `latest`. |
-| [IaC](https://github.com/infamousrusty/IaC) | My homelab, written down as code so it can be rebuilt from scratch. |
-| [tree-amigos](https://github.com/infamousrusty/tree-amigos) | A plant tracker for the garden, because not everything has to be about security. |
+- [**the-cookie-jar**](https://github.com/infamousrusty/the-cookie-jar): a self-hosted way to run and manage a small fleet of ESP32 wireless nodes from Home Assistant. It works completely offline and keeps privacy in mind from the start.
+- [**tagsha**](https://github.com/infamousrusty/tagsha): looks up the exact SHA behind a container image tag, so you can stop trusting `latest`.
 
 I mostly write Go, Rust, TypeScript, Python and shell, and spend a lot of time around Linux, containers and infrastructure as code.
 
